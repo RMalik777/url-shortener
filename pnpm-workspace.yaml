@@ -22,7 +22,7 @@ catalog:
   '@base-ui/react': ^1.9.0
   '@better-auth/passkey': ^1.7.27
   '@better-auth/utils': ^0.5.1
-  '@cloudflare/vite-plugin': ^1.70.1
+  '@cloudflare/vite-plugin': ^1.70.2
   '@cloudflare/workers-types': ^5.20261121.1
   '@codspeed/vitest-plugin': ^6.1.1
   '@eslint/compat': ^2.1.1
