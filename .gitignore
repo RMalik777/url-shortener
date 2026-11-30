@@ -19,3 +19,7 @@ todos.json
 
 # Better Auth CLI output (`pnpm auth:generate`), merged by hand into auth-schema.ts
 auth-schema.generated.ts
+
+# Skills
+.agents
+.claude
