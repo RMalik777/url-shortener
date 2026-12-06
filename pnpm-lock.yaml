@@ -340,8 +340,8 @@ catalogs:
       specifier: ^31.0.1
       version: 31.0.1
     lucide-react:
-      specifier: ^1.84.0
-      version: 1.84.0
+      specifier: ^1.87.0
+      version: 1.87.0
     onedollarstats:
       specifier: ^0.0.26
       version: 0.0.26
@@ -442,7 +442,7 @@ importers:
         version: 0.45.4(@cloudflare/workers-types@5.20261129.1)(kysely@0.29.4)
       lucide-react:
         specifier: 'catalog:'
-        version: 1.84.0(@types/react@19.3.3)(react@19.3.1)
+        version: 1.87.0(@types/react@19.3.3)(react@19.3.1)
       onedollarstats:
         specifier: 'catalog:'
         version: 0.0.26(react@19.3.1)
@@ -602,7 +602,7 @@ importers:
         version: 0.8.3(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261129.1)(kysely@0.29.4))(zod@4.6.7)
       lucide-react:
         specifier: 'catalog:'
-        version: 1.84.0(@types/react@19.3.3)(react@19.3.1)
+        version: 1.87.0(@types/react@19.3.3)(react@19.3.1)
       onedollarstats:
         specifier: 'catalog:'
         version: 0.0.26(react@19.3.1)
@@ -798,7 +798,7 @@ importers:
         version: 0.5.2
       lucide-react:
         specifier: 'catalog:'
-        version: 1.84.0(@types/react@19.3.3)(react@19.3.1)
+        version: 1.87.0(@types/react@19.3.3)(react@19.3.1)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4466,8 +4466,8 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  lucide-react@1.84.0:
-    resolution: {integrity: sha512-kTIK/SVxMHW/d7hpjgleufRON3s6iWOvv7w9C8AeGQDYM4tDyWp58xltDHzlh7+x2uydNevrr7FgiAv0/dynLA==}
+  lucide-react@1.87.0:
+    resolution: {integrity: sha512-SknCZh7z3kMrElgPqccejETuS8GQwm69UoISu9XyeyXZIXdVUmrBukvbfAsy81JwrrojoiyZmnYRo/uzABIpFw==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -8823,7 +8823,7 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-react@1.84.0(@types/react@19.3.3)(react@19.3.1):
+  lucide-react@1.87.0(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
