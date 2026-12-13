@@ -74,7 +74,7 @@ catalog:
   vite: ^8.4.1
   vitest: ^5.1.2
   web-vitals: ^6.2.3
-  wrangler: ^4.171.0
+  wrangler: ^4.173.0
   zod: ^4.6.7
 
 cleanupUnusedCatalogs: true
