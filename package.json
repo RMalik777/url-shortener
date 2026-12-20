@@ -33,7 +33,7 @@
 		"@repo/typescript-config": "workspace:*",
 		"prettier": "^3.10.2",
 		"prettier-plugin-tailwindcss": "catalog:",
-		"turbo": "^2.11.14"
+		"turbo": "^2.11.17"
 	},
 	"packageManager": "pnpm@12.26.0",
 	"engines": {
